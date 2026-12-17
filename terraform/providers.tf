@@ -4,7 +4,7 @@ terraform {
   required_providers {
     grafana = {
       source  = "grafana/grafana"
-      version = "~> 4.8"
+      version = "~> 5.2"
     }
     aws = {
       source  = "hashicorp/aws"
